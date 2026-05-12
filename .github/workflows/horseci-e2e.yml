@@ -7,11 +7,11 @@ jobs:
     steps:
     - uses: actions/checkout@v3
     - name: Set up Rust
-      uses: actions-rs/toolchain@v1
+      uses: dtolnay/rust-toolchain@stable
       with:
         toolchain: stable
         override: true
     - name: Run tests
       run: cargo test --workspace --all-features
 
-# Run ID: pr8ruv62
+# Run ID: viz6wr8t
